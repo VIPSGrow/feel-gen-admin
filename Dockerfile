@@ -7,11 +7,16 @@ COPY package*.json ./
 RUN npm install
 
 # Step 3: Source code copy karein aur build karein
+# NEXT_PUBLIC_* values are embedded into the client bundle at build time.
 COPY . .
 
-# Environment variables (Build time par zaroori hain)
+# Pass deployment-specific values with --build-arg when building the image.
 ARG NEXT_PUBLIC_API_URL=https://backend.feelsafeco.in
+ARG NEXT_PUBLIC_APP_URL=https://panel.feelsafeco.in
+ARG NEXT_PUBLIC_RAZORPAY_KEY_ID
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
+ENV NEXT_PUBLIC_APP_URL=$NEXT_PUBLIC_APP_URL
+ENV NEXT_PUBLIC_RAZORPAY_KEY_ID=$NEXT_PUBLIC_RAZORPAY_KEY_ID
 
 RUN npm run build
 
