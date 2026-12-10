@@ -76,6 +76,10 @@ export const rolePermissions: Record<string, string[]> = {
     'policies:delete',
     'policies:download',
     'my-profile',
+    'franchises',
+    'franchises-list',
+    'add-franchise',
+    'franchise-commission',
 
     'analytics',
     'members',
@@ -180,6 +184,15 @@ export const rolePermissions: Record<string, string[]> = {
     'activation',
     'my-tickets',
     
+  ],
+  'franchise':[
+    'dashboard',
+    'kyc',    
+    'franchise-pos',
+    'franchise-orders',
+    'franchise-wallet',
+    'franchise-withdraw',
+    'franchise-sales-report',
   ]
 };
 

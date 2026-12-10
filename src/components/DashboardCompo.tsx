@@ -13,7 +13,7 @@ import DistributorDashboard from './DistributorDashboard'
 import type { DashboardData, DashboardCharts, DashboardOrder, DistributorDashboardData, DistributorCharts, DistributorRecentOrder } from '@/types/dashboard'
 
 const DashboardCompo = () => {
-    const { data, loading, isDistributor } = useDashboard()
+    const { data, loading, isDistributor, isFranchise } = useDashboard()
     const { user, updateUserProfile } = useAuth()
     const userId = user?.id
 
@@ -42,6 +42,11 @@ const DashboardCompo = () => {
 
     // If user is a Distributor, show Distributor-specific dashboard
     if (isDistributor) {
+        return <DistributorDashboard data={data as DistributorDashboardData} loading={loading} />
+    }
+
+    // If user is a Franchise, show Franchise dashboard (reuse distributor layout)
+    if (isFranchise) {
         return <DistributorDashboard data={data as DistributorDashboardData} loading={loading} />
     }
 

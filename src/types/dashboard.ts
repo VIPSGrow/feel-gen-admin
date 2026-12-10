@@ -260,9 +260,10 @@ export interface DistributorDashboardData {
   charts: DistributorCharts;
 }
 
-export interface DistributorDashboardResponse {
+export type FranchiseDashboardData = DistributorDashboardData;
+export interface FranchiseDashboardResponse {
   success: boolean;
-  data: DistributorDashboardData;
+  data: FranchiseDashboardData;
   errors: string[];
   message: string;
 }

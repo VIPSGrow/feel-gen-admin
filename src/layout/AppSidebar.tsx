@@ -26,7 +26,7 @@ import {
   UserCircleIcon,
 } from "../icons/index";
 import SidebarWidget from "./SidebarWidget";
-import { GitPullRequestIcon, IdCardIcon, ImageIcon, ShieldCheck, Users } from "lucide-react";
+import { Building2, GitPullRequestIcon, IdCardIcon, ImageIcon, ShieldCheck, Users, ShoppingCart as ShoppingCartIcon } from "lucide-react";
 
 type NavItem = {
   superAdminOnly?: boolean;
@@ -49,6 +49,36 @@ const allNavItems: NavItem[] = [
     name: "All Members",
     permission: "members",
     path: "/members",
+  },
+  {
+    icon: <Building2 />,
+    name: "Franchises",
+    permission: "franchises",    
+    subItems: [
+      { name: "All Franchises", path: "/franchises", permission: 'franchises-list' },
+      {
+        name: "Add Franchise",
+        path: "/franchises/create",
+        permission: 'add-franchise'
+      },
+      {
+        name: "Franchise Commission",
+        path: "/franchises/commission",
+        permission: 'franchise-commission'
+      }
+    ]
+  },
+  {
+    icon: <ShoppingCartIcon />,
+    name: "Franchise POS",
+    permission: "franchise-pos",
+    subItems: [
+      { name: "Create Order", path: "/franchise-pos", permission: 'franchise-pos' },
+      { name: "My Orders", path: "/franchise-orders", permission: 'franchise-orders' },
+      { name: "Wallet", path: "/franchise-wallet", permission: 'franchise-wallet' },
+      { name: "Sales Report", path: "/franchise-sales-report", permission: 'franchise-sales-report' },
+      { name: "Withdraw Request", path: "/franchise-withdraw", permission: 'franchise-withdraw' },
+    ]
   },
   {
     icon: <UserCircleIcon />,
@@ -605,8 +635,8 @@ const AppSidebar: React.FC = () => {
                 type="button"
                 onClick={() => handleSubmenuToggle(index, menuType)}
                 className={`w-full menu-item group ${openSubmenu?.type === menuType && openSubmenu?.index === index
-                    ? "menu-item-active"
-                    : "menu-item-inactive"
+                  ? "menu-item-active"
+                  : "menu-item-inactive"
                   } cursor-pointer ${!isExpanded && !isHovered ? "lg:justify-center" : "lg:justify-start"}`}
               >
                 <span className={`${openSubmenu?.type === menuType && openSubmenu?.index === index ? "menu-item-icon-active" : "menu-item-icon-inactive"}`}>
@@ -618,8 +648,8 @@ const AppSidebar: React.FC = () => {
                 {(isExpanded || isHovered || isMobileOpen) && (
                   <ChevronDownIcon
                     className={`ml-auto w-5 h-5 transition-transform duration-200 ${openSubmenu?.type === menuType && openSubmenu?.index === index
-                        ? "rotate-180 text-brand-500"
-                        : ""
+                      ? "rotate-180 text-brand-500"
+                      : ""
                       }`}
                   />
                 )}
