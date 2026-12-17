@@ -122,7 +122,7 @@ const FranchiseOrdersPage = () => {
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <Badge variant="outline" className="flex items-center gap-2">
+          <Badge>
             <span className="text-xs font-medium">{user?.full_name || user?.username}</span>
           </Badge>
         </div>

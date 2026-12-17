@@ -53,7 +53,7 @@ const allNavItems: NavItem[] = [
   {
     icon: <Building2 />,
     name: "Franchises",
-    permission: "franchises",    
+    permission: "franchises",
     subItems: [
       { name: "All Franchises", path: "/franchises", permission: 'franchises-list' },
       {
@@ -78,8 +78,10 @@ const allNavItems: NavItem[] = [
       { name: "Wallet", path: "/franchise-wallet", permission: 'franchise-wallet' },
       { name: "Sales Report", path: "/franchise-sales-report", permission: 'franchise-sales-report' },
       { name: "Withdraw Request", path: "/franchise-withdraw", permission: 'franchise-withdraw' },
+      { name: "Inventory", path: "/franchise-inventory", permission: 'inventory' },
     ]
   },
+
   {
     icon: <UserCircleIcon />,
     name: "All E Users",

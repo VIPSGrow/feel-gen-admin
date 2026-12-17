@@ -190,9 +190,18 @@ export const rolePermissions: Record<string, string[]> = {
     'kyc',    
     'franchise-pos',
     'franchise-orders',
-    'franchise-wallet',
+    
     'franchise-withdraw',
     'franchise-sales-report',
+    'purchase-order',
+    'shop',
+    'franchise-inventory',
+    'purchase',
+    'cart',
+    'distributor-orders',
+    'products',
+    'placed_order',
+    'checkout'
   ]
 };
 
