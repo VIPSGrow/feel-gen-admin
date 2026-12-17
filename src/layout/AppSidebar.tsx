@@ -78,7 +78,7 @@ const allNavItems: NavItem[] = [
       { name: "Wallet", path: "/franchise-wallet", permission: 'franchise-wallet' },
       { name: "Sales Report", path: "/franchise-sales-report", permission: 'franchise-sales-report' },
       { name: "Withdraw Request", path: "/franchise-withdraw", permission: 'franchise-withdraw' },
-      { name: "Inventory", path: "/franchise-inventory", permission: 'inventory' },
+      { name: "Inventory", path: "/franchise-inventory", permission: 'franchise-inventory' },
     ]
   },
 
