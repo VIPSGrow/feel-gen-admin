@@ -61,11 +61,11 @@ const allNavItems: NavItem[] = [
         path: "/franchises/create",
         permission: 'add-franchise'
       },
-      {
-        name: "Franchise Commission",
-        path: "/franchises/commission",
-        permission: 'franchise-commission'
-      }
+      // {
+      //   name: "Franchise Commission",
+      //   path: "/franchises/commission",
+      //   permission: 'franchise-commission'
+      // }
     ]
   },
   {
@@ -75,10 +75,10 @@ const allNavItems: NavItem[] = [
     subItems: [
       { name: "Create Order", path: "/franchise-pos", permission: 'franchise-pos' },
       { name: "My Orders", path: "/franchise-orders", permission: 'franchise-orders' },
-      { name: "Wallet", path: "/franchise-wallet", permission: 'franchise-wallet' },
+      // { name: "Wallet", path: "/franchise-wallet", permission: 'franchise-wallet' },
       { name: "Sales Report", path: "/franchise-sales-report", permission: 'franchise-sales-report' },
-      { name: "Withdraw Request", path: "/franchise-withdraw", permission: 'franchise-withdraw' },
-      { name: "Inventory", path: "/franchise-inventory", permission: 'franchise-inventory' },
+      // { name: "Withdraw Request", path: "/franchise-withdraw", permission: 'franchise-withdraw' },
+      
     ]
   },
 
@@ -158,6 +158,7 @@ const allNavItems: NavItem[] = [
         path: "/placed_order",
         permission: 'placed_order'
       },
+      { name: "Inventory", path: "/franchise-inventory", permission: 'franchise-inventory' },
       {
         name: "Recieved Order",
         path: "/recieved_order",
